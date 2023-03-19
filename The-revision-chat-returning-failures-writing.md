@@ -4,10 +4,11 @@
  *  Modified by Chu Alan "sprite"
  *
  * Released under the MIT license.
- *
+ * and found in https://johnresig.com/projects/javascript-diff-algorithm/#postcomment
  * More Info:
  *  http://ejohn.org/projects/javascript-diff-algorithm/
  */
+
 
 function escape(s) {
     var n = s;
